@@ -1,2 +1,3 @@
-# Smart-To-do-List
-My Flutter To-do List Project
+# flutter_application_2
+
+A new Flutter project.
